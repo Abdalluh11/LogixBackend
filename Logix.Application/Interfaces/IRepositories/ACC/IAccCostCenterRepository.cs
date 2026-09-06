@@ -1,0 +1,11 @@
+﻿
+using Logix.Domain.ACC;
+
+namespace Logix.Application.Interfaces.IRepositories.ACC
+{
+
+    public interface IAccCostCenterRepository : IGenericRepository<AccCostCenter>
+    {
+        Task<IEnumerable<AccCostCenterVws>> GetAllVW();
+    }
+}

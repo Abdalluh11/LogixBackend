@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Logix.Domain.Hotel
+{
+    [Table("Hot_WelcomeKit")]
+    public partial class HotWelcomeKit
+    {
+        [Key]
+        [Column("ID")]
+        public long Id { get; set; }
+
+        [StringLength(100)]
+        public string KitName { get; set; } = null!;
+
+        public string? Description { get; set; }
+
+        public long? CreatedBy { get; set; }
+
+        [Column(TypeName = "datetime")]
+        public DateTime? CreatedOn { get; set; }
+
+        public long? ModifiedBy { get; set; }
+
+        [Column(TypeName = "datetime")]
+        public DateTime? ModifiedOn { get; set; }
+
+        public bool? IsDeleted { get; set; }
+    }
+}
